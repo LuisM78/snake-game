@@ -2,6 +2,10 @@
 
 A simple browser-based Snake game built with HTML, CSS, and JavaScript.
 
+## Live Demo
+
+https://luism78.github.io/snake-game/
+
 ## Run
 
 Open `index.html` in your browser.
